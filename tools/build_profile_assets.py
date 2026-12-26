@@ -93,12 +93,12 @@ def about_panel() -> None:
 
 def footer_panel() -> None:
     width, height = 960, 88
-    parts = svg_open(width, height, "Open to internships and collaborations")
+    parts = svg_open(width, height, "Open to work and collaborations")
     parts += [
         f'<line x1="8" y1="8" x2="952" y2="8" stroke="{LINE}"/>',
         f'<circle cx="22" cy="48" r="5" fill="{CYAN}"/>',
         f'<text x="40" y="54" fill="{CYAN}" font-family="{FONT}" font-size="15" letter-spacing="2">PROFILE ONLINE</text>',
-        f'<text x="952" y="54" text-anchor="end" fill="{MAGENTA}" font-family="{FONT}" font-size="15" letter-spacing="2">OPEN TO INTERNSHIPS</text>',
+        f'<text x="952" y="54" text-anchor="end" fill="{MAGENTA}" font-family="{FONT}" font-size="15" letter-spacing="2">OPEN TO WORK</text>',
         "</svg>",
     ]
     write(ASSETS / "footer.svg", parts)

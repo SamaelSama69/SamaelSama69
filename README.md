@@ -95,8 +95,8 @@ I build applied machine-learning systems in Python. Earlier work is classical ML
   <a href="https://github.com/SamaelSama69"><img src="assets/links/github.svg" width="22%" alt="GitHub"></a>
 </p>
 
-<p align="center">Open to internships and collaborations in data science and applied machine learning.</p>
+<p align="center">Open to work and collaborations in data science and applied machine learning.</p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Profile online. Open to internships.">
+  <img src="assets/footer.svg" width="100%" alt="Profile online. Open to work.">
 </p>
