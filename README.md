@@ -52,6 +52,12 @@
       <a href="https://github.com/SamaelSama69/SmartTrader-X"><img src="assets/card-trader.png" alt="SmartTrader-X. Regime-aware NSE and BSE trading with a Streamlit desk."></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/SamaelSama69/basalt-qwen4-lora"><img src="assets/card-basalt.png" alt="Basalt Qwen4 LoRA. 64 concurrent runtime-LoRA requests on one Blackwell GPU, token-exact and crash-free. CUDA, C++, PEFT LoRA."></a>
+    </td>
+    <td width="50%"></td>
+  </tr>
 </table>
 
 SQL analytics, credit-card fraud, customer churn, and bank segmentation are in the other repositories.
